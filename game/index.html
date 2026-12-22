@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>灯笼港卡丁车 Lantern Bay Kart GP</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1ea9ff; height: 100%; overflow: hidden; }
+  #stage { display: flex; align-items: center; justify-content: center; height: 100vh;
+           background: linear-gradient(180deg, #57d2ff 0%, #a8ecff 55%, #fff6c9 100%); }
+  canvas { width: min(100vw, 177.78vh); height: auto; display: block;
+           box-shadow: 0 18px 60px rgba(23,58,107,.35); border-radius: 10px; background: #57d2ff; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
